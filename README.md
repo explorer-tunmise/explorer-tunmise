@@ -1,4 +1,31 @@
-## Hi there 👋
+# Hi, I'm Tunmise Adewole 👋
+
+Aspiring Software Developer and Bioinformatics Enthusiast.
+
+## About Me
+
+- Learning Frontend Development through TechieVersity
+- Exploring Bioinformatics and Cancer Genomics
+- Building projects with JavaScript and Python
+
+## Technologies
+
+- HTML
+- CSS
+- JavaScript
+- Python
+- Git
+- Linux
+
+## Current Projects
+
+- Frontend UI Challenges
+- Tumor vs Normal Gene Expression Analysis
+- Cancer Genomics Machine Learning Project
+
+## Connect With Me
+
+- GitHub: github.com/explorer_tunmise
 
 <!--
 **explorer-tunmise/explorer-tunmise** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
